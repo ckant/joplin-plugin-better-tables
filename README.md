@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="#todo">
+  <a href="https://discourse.joplinapp.org/t/plugin-better-tables/49029">
     <img alt="Joplin Plugin" src="https://img.shields.io/npm/v/joplin-plugin-better-tables?logo=joplin&label=plugin&color=1071D3&style=flat-square" />
   </a>
-  <a href="#todo">
+  <a href="https://discourse.joplinapp.org/t/plugin-better-tables/49029">
     <img alt="Downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fckant%2Fjoplin-plugin-stats%2Frefs%2Fheads%2Fmain%2Fdownloads.json&query=%24%5Bcom.ckant.joplin-plugin-better-tables%5D&style=flat-square&label=downloads&color=0D98ba" />
   </a>
   <a href="https://github.com/ckant/joplin-plugin-better-tables/blob/main/LICENSE">
