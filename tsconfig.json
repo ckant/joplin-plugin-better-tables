@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist/",
+    "module": "commonjs",
+    "target": "es2019",
+    "jsx": "react",
+    "allowJs": true,
+    "baseUrl": ".",
+    "strict": true,
+    "allowSyntheticDefaultImports": true,
+    "noImplicitReturns": true,
+    "paths": {
+      "#ext/*": ["src/ext/*"],
+      "#cmExtension/*": ["src/cmExtension/*"],
+      "#cmExtensionIpc/*": ["src/cmExtensionIpc/*"],
+      "#contentScript/*": ["src/contentScript/*"],
+      "#joplinPlugin/*": ["src/joplinPlugin/*"],
+      "#joplinPluginIpc/*": ["src/joplinPluginIpc/*"]
+    },
+    "typeRoots": ["./node_modules/@types", "./types"]
+  }
+}

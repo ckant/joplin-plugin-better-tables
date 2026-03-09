@@ -1,0 +1,71 @@
+{
+  "name": "joplin-plugin-better-tables",
+  "version": "1.0.0",
+  "description": "Powerful interactive table editor for Joplin notes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckant/joplin-plugin-better-tables.git"
+  },
+  "scripts": {
+    "dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
+    "lint": "prettier --check . && eslint .",
+    "lint:ci": "(trap 'RC=1' ERR; echo 'Running prettier'; npm run prettier; echo 'Running eslint'; npm run eslint; exit $RC)",
+    "prepare": "npm run dist",
+    "updateVersion": "webpack --env joplin-plugin-config=updateVersion",
+    "update": "npm install -g generator-joplin && yo joplin --node-package-manager npm --update --force",
+    "eslint": "eslint src",
+    "eslint:fix": "eslint --fix src",
+    "prettier": "prettier --check src",
+    "prettier:fix": "prettier --write src"
+  },
+  "author": {
+    "name": "Chris Kant",
+    "url": "https://ckant.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "joplin-plugin"
+  ],
+  "files": [
+    "publish"
+  ],
+  "devDependencies": {
+    "@codemirror/autocomplete": "^6.20.0",
+    "@codemirror/commands": "^6.10.1",
+    "@codemirror/lang-html": "^6.4.11",
+    "@codemirror/language": "^6.10.4",
+    "@codemirror/search": "^6.5.8",
+    "@codemirror/state": "^6.5.4",
+    "@codemirror/view": "^6.35.0",
+    "@eslint/compat": "^2.0.1",
+    "@eslint/js": "^9.39.2",
+    "@lezer/markdown": "^1.6.3",
+    "@mobily/ts-belt": "^3.13.1",
+    "@types/node": "^22.19.7",
+    "@vitest/coverage-v8": "^4.0.18",
+    "@vitest/ui": "^4.0.18",
+    "camelcase": "^9.0.0",
+    "chalk": "^4.1.0",
+    "codemirror-markdown-tables": "^1.0.0",
+    "copy-webpack-plugin": "^11.0.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "eslint-plugin-tsdoc": "^0.5.0",
+    "eslint-plugin-unicorn": "^62.0.0",
+    "eslint-webpack-plugin": "^5.0.2",
+    "fs-extra": "^10.1.0",
+    "glob": "^8.0.3",
+    "prettier": "^3.8.1",
+    "tar": "^7.5.6",
+    "ts-loader": "^9.5.1",
+    "tsconfig-paths-webpack-plugin": "^4.2.0",
+    "type-fest": "^5.4.1",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.53.1",
+    "vite-tsconfig-paths": "^6.0.5",
+    "vitest": "^4.0.18",
+    "webpack": "^5.74.0",
+    "webpack-cli": "^4.10.0"
+  }
+}
