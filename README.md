@@ -23,8 +23,8 @@
 <p align="center">
   <a href="#features">Features</a> •
   <a href="#installation">Installation</a> •
-  <a href="#usage">Usage</a> •
   <a href="#settings">Settings</a> •
+  <a href="#troubleshooting">Troubleshooting</a> •
   <a href="#credits">Credits</a> •
   <a href="#license">License</a>
 </p>
@@ -140,6 +140,11 @@
 - **Assign** a **keyboard shortcut** in <kbd>Settings</kbd>-><kbd>Keyboard Shortcuts</kbd>-><kbd>Insert table</kbd>
 
 ## Installation
+
+> [!IMPORTANT]
+> The plugin doesn't work with the legacy Markdown editor.
+>
+> Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>General</kbd> settings.
 
 ```
 Search for Better Tables in Joplin [Settings]->[Plugins]
@@ -265,6 +270,12 @@ Custom stylesheets can also override styles and themes
   --tbl-style-font-size: 13px;
 }
 ```
+
+## Troubleshooting
+
+### The plugin isn't working
+
+Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>General</kbd> settings.
 
 ## Credits
 
