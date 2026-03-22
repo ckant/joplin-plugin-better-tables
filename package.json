@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
-    "lint": "prettier --check . && eslint .",
+    "lint": "prettier --check src && eslint src",
     "lint:ci": "(trap 'RC=1' ERR; echo 'Running prettier'; npm run prettier; echo 'Running eslint'; npm run eslint; exit $RC)",
     "prepare": "npm run dist",
     "updateVersion": "webpack --env joplin-plugin-config=updateVersion",
