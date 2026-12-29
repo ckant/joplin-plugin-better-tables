@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> This plugin is incompatible with a few new Joplin features which are enabled by default.
+>
+> To use this plugin, the following changes must be made in Joplin settings:
+>
+> - **Uncheck** <kbd>Editor</kbd>-><kbd>Markdown editor: Render markup in editor</kbd>
+> - **Uncheck** <kbd>Editor</kbd>-><kbd>Markdown editor: Interactive table editing</kbd>
+
 <h1 align="center">
   <img alt="logo" src="media/logo.svg" width="250">
 </h1>
@@ -142,6 +150,14 @@
 ## Installation
 
 > [!IMPORTANT]
+> This plugin is incompatible with a few new Joplin features which are enabled by default.
+>
+> To use this plugin, the following changes must be made in Joplin settings:
+>
+> - **Uncheck** <kbd>Editor</kbd>-><kbd>Markdown editor: Render markup in editor</kbd>
+> - **Uncheck** <kbd>Editor</kbd>-><kbd>Markdown editor: Interactive table editing</kbd>
+
+> [!IMPORTANT]
 > The plugin doesn't work with the legacy Markdown editor.
 >
 > Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>Editor</kbd> settings under the <kbd>Show Advanced Settings</kbd> toggle.
@@ -275,7 +291,9 @@ Custom stylesheets can also override styles and themes
 
 ### The plugin isn't working
 
-Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>Editor</kbd> settings under the <kbd>Show Advanced Settings</kbd> toggle.
+- Ensure that `Markdown editor: Render markup in editor` is **unchecked** in Joplin <kbd>Editor</kbd> settings.
+- Ensure that `Markdown editor: Interactive table editing` is **unchecked** in Joplin <kbd>Editor</kbd> settings.
+- Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>Editor</kbd> settings under the <kbd>Show Advanced Settings</kbd> toggle.
 
 ## Credits
 
