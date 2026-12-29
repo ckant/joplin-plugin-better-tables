@@ -144,7 +144,7 @@
 > [!IMPORTANT]
 > The plugin doesn't work with the legacy Markdown editor.
 >
-> Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>General</kbd> settings.
+> Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>Editor</kbd> settings under the <kbd>Show Advanced Settings</kbd> toggle.
 
 ```
 Search for Better Tables in Joplin [Settings]->[Plugins]
@@ -275,7 +275,7 @@ Custom stylesheets can also override styles and themes
 
 ### The plugin isn't working
 
-Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>General</kbd> settings.
+Ensure that `Use the legacy Markdown editor` is **unchecked** in Joplin <kbd>Editor</kbd> settings under the <kbd>Show Advanced Settings</kbd> toggle.
 
 ## Credits
 
